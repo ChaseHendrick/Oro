@@ -166,7 +166,7 @@ export function openSaveForm(ctx, anchor, kind) {
     value: current && current !== 'Init' ? current : '', placeholder: kind === 'patch' ? 'My patch' : 'My scene',
   });
   const initial = userItem(presets, kind, current);
-  const metadata = kind === 'patch' ? { category: h('input', { class: 'field', 'aria-label': 'Patch category', maxlength: '30', value: initial?.category || 'User' }), author: h('input', { class: 'field', 'aria-label': 'Patch author', maxlength: '60', value: initial?.author || 'Chase Hendrick' }), folder: h('input', { class: 'field', 'aria-label': 'Patch folder', maxlength: '80', value: initial?.folder || 'My patches' }) } : null;
+  const metadata = kind === 'patch' ? { category: h('input', { class: 'field', 'aria-label': 'Patch category', maxlength: '30', value: initial?.category || 'User' }), author: h('input', { class: 'field', 'aria-label': 'Patch author', maxlength: '60', value: initial?.author || 'Hendrick Research' }), folder: h('input', { class: 'field', 'aria-label': 'Patch folder', maxlength: '80', value: initial?.folder || 'My patches' }) } : null;
   const go = h('button', { type: 'submit', class: 'btn btn--primary btn--sm' }, 'Save');
   // Pedal presets (v1.1): only with the pedal rig and a pedal that takes presets.
   const existing = () => userItem(presets, kind, input.value.trim());

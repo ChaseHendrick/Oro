@@ -200,7 +200,7 @@ export function createPresets({ store, storage = safeStorage(), random = Math.ra
   function patches() {
     return allPatches().map(p => ({
       id: p.id, name: p.name, category: p.category, factory: !!p.factory, tags: (p.tags || []).slice(),
-      author: p.author || (p.factory ? 'Chase Hendrick' : ''), folder: p.folder || (p.factory ? 'Factory' : ''),
+      author: p.author || (p.factory ? 'Hendrick Research' : ''), folder: p.folder || (p.factory ? 'Factory' : ''),
       favoriteSlots: favorites.flatMap((id, i) => id === p.id ? [i] : []),
       pedalPresets: p.pedalPresets ? { ...p.pedalPresets } : null,
     }));
